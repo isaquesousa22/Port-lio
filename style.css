@@ -1,0 +1,163 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+      animation: fadeIn 0.5s ease-in;
+    }
+
+    
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+    
+    .perfil {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 400px;
+      margin: 20px auto;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .perfil li{
+      font-size: 12px;
+    }
+
+    .perfil:hover {
+      transform: scale(1.02);
+    }
+
+    .perfil img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    .perfil h2 {
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .perfil p {
+      color: #555;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    
+    .habilidades, .ferramentas, .projetos {
+      margin-top: 30px;
+     color: #004080;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      background-color: #e6f0ff;
+      margin: 5px auto;
+      max-width: 250px;
+      border-radius: 8px;
+      padding: 8px;
+      color: #333;
+   
+    }
+
+    
+.projetos {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+.projetos a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #0066cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.projetos a:hover {
+  background-color: #004999;
+}
+
+    .projeto1, .projeto2 {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 400px;
+      padding: 20px;
+      text-align: left;
+      transition: transform 0.3s ease;
+    }
+
+    .projeto1:hover, .projeto2:hover {
+      transform: scale(1.02);
+    }
+
+    .projeto1 p, .projeto2 p {
+      font-size: 14px;
+      color: #444;
+    }
+
+    
+
+    
+    @media (min-width: 600px) {
+      .habilidades ul, .ferramentas ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      li {
+        width: 180px;
+      }
+    }
+
+    
+    @media (min-width: 1000px) {
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .perfil {
+        max-width: 500px;
+      }
+
+      .habilidades, .ferramentas, .projetos {
+        width: 80%;
+        max-width: 900px;
+      }
+
+      .projetos {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .projeto1, .projeto2 {
+        width: 40%;
+        margin: 10px;
+      }
+    }
